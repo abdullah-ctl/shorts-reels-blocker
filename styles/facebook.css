@@ -1,0 +1,56 @@
+/* Facebook Reels & Sponsored Ads Blocking CSS */
+
+/* ========== REELS ========== */
+
+/* Hide Reels navigation item in left sidebar */
+[role="navigation"] a[href*="/reels/"],
+[role="complementary"] a[href*="/reels/"] {
+  display: none !important;
+}
+
+/* Hide Reels in top navbar */
+nav a[href*="/reels/"] {
+  display: none !important;
+}
+
+/* Hide "Reels and short videos" tray in News Feed */
+[aria-label="Reels and short videos"] {
+  display: none !important;
+}
+
+/* Hide Reel posts in feed */
+div[role="article"]:has(a[href*="/reels/"]) {
+  display: none !important;
+}
+
+/* Hide Reels section containers */
+div:has(> div > div > a[href*="/reels/"]) {
+  display: none !important;
+}
+
+/* Generic fallback for reels containers */
+div[data-pagelet*="Reels"] {
+  display: none !important;
+}
+
+/* ========== SPONSORED ADS ========== */
+
+/* Hide ads with Facebook ads link */
+a[href*="ads.facebook.com"] {
+  display: none !important;
+}
+
+/* Hide sponsored content with data-testid */
+div[data-testid*="sponsored"] {
+  display: none !important;
+}
+
+/* Hide ads with sponsored content aria-label */
+div[aria-label*="sponsored content"] {
+  display: none !important;
+}
+
+/* Hide menu buttons for sponsored content */
+div[role="button"][aria-label*="sponsored content"] {
+  display: none !important;
+}

@@ -1,0 +1,115 @@
+/* YouTube Shorts & Reels Blocking CSS */
+
+/* ========== SHORTS ========== */
+
+/* Hide Shorts button in sidebar */
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-guide-entry-renderer:has(a[href="/shorts"]) {
+  display: none !important;
+}
+
+/* Hide Shorts shelves/rows on Home feed */
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Hide Shorts sections in search results */
+ytd-reel-shelf-renderer.style-scope.ytd-item-section-renderer {
+  display: none !important;
+}
+
+/* Hide Shorts shelf in home feed */
+ytd-rich-section-renderer:has(ytd-reel-shelf-renderer) {
+  display: none !important;
+}
+
+/* Hide "Shorts" chip in feed */
+ytd-feed-filter-chip-bar-renderer:has(
+  yt-chip-cloud-chip-renderer:has(a[href="/shorts"])
+) {
+  display: none !important;
+}
+
+/* Hide any element containing Shorts video player */
+ytd-player:has(video[src*="shorts"]) {
+  display: none !important;
+}
+
+/* Generic fallback for Shorts containers */
+ytd-rich-item-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Hide Shorts tab in channel pages */
+yt-tab-shape:has(a[href*="/shorts"]) {
+  display: none !important;
+}
+
+/* ========== REELS ========== */
+
+/* Hide Reels button in sidebar */
+ytd-guide-entry-renderer:has(a[href*="/reels"]),
+ytd-guide-entry-renderer:has(a[title="Reels"]),
+ytd-guide-entry-renderer:has(a[title="reels"]) {
+  display: none !important;
+}
+
+/* Hide Reel item renderers (individual reels in feed) */
+ytd-reel-item-renderer {
+  display: none !important;
+}
+
+/* Hide Reel player overlay */
+ytd-reel-player-overlay-renderer {
+  display: none !important;
+}
+
+/* Hide Reel shelves/rows */
+ytd-reel-shelf-renderer,
+ytd-reel-shelf-renderer.style-scope {
+  display: none !important;
+}
+
+/* Hide any container with Reel content */
+ytd-rich-section-renderer:has(ytd-reel-item-renderer) {
+  display: none !important;
+}
+
+/* Hide Reels in search results */
+ytd-item-section-renderer:has(ytd-reel-shelf-renderer) {
+  display: none !important;
+}
+
+/* Hide Reel links */
+a[href*="/reels/"],
+a[href*="/shorts/"] {
+  display: none !important;
+}
+
+/* Hide Reel video elements */
+video[src*="reel"],
+video[src*="shorts"] {
+  display: none !important;
+}
+
+/* Hide Reel grid items */
+ytd-rich-grid-media-renderer:has(a[href*="/reels/"]),
+ytd-rich-grid-media-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Hide Reels section containers */
+ytd-section-list-renderer:has(ytd-reel-shelf-renderer),
+ytd-section-list-renderer:has(ytd-reel-item-renderer) {
+  display: none !important;
+}
+
+/* Hide Reels tab in channel pages */
+yt-tab-shape:has(a[href*="/reels"]) {
+  display: none !important;
+}
+
+/* Hide Reels in sidebar menu */
+ytd-guide-entry-renderer:has(#endpoint[href*="/reels"]) {
+  display: none !important;
+}
