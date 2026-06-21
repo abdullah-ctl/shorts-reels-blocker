@@ -11,7 +11,6 @@ A secure, open source Chrome extension that blocks YouTube Shorts, YouTube Reels
 ## Features
 
 - **YouTube Shorts Blocker** - Removes Shorts shelves, buttons, and links from YouTube
-- **YouTube Reels Blocker** - Hides all Reels content on YouTube
 - **Facebook Reels Blocker** - Removes Reels from Facebook feed and navigation
 - **Facebook Ads Blocker** - Hides sponsored posts and right sidebar ads
 - **Dynamic Content Handling** - Catches dynamically loaded content using MutationObserver
